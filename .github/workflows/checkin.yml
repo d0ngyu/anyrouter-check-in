@@ -85,10 +85,10 @@ jobs:
         SOFTETHER_VPN_CONFIG: ${{ secrets.SOFTETHER_VPN_CONFIG }}
         PROXY_SUBSCRIPTION_URL: ${{ secrets.PROXY_SUBSCRIPTION_URL }}
         PROXY_SHARE_LINKS: ${{ secrets.PROXY_SHARE_LINKS }}
-        PROXY_TEST_URL: https://www.google.com/generate_204
+        PROXY_TEST_URL: https://agentrouter.org/login
         MIHOMO_VERSION: v1.19.27
         SINGBOX_VERSION: v1.14.1
-        PROXY_REQUIRED: false
+        PROXY_REQUIRED: true
       run: bash scripts/setup_proxy.sh
 
     - name: 执行签到
